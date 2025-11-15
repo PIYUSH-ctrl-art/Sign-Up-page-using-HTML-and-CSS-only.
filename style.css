@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Momo+Signature&family=Press+Start+2P&display=swap');
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: 0;
+
+}
+
+body {
+        font-family: "Momo Signature", cursive;
+}
+
+.outer-box {
+        position:fixed;
+        width: 100vw;
+        height: 100vh;
+        background: linear-gradient(to top right, rgb(83, 83, 223), rgb(235, 59, 235));
+}
+
+.inner-box {
+        width: 400px;
+        margin: 0 auto;
+        position: relative;
+        top: 20%;
+        padding: 20px 40px;
+        background-color: rgb(191, 103, 249);
+        border-radius: 8px;
+        box-shadow: 5px 5px 10px rgb(55, 55, 55);
+        z-index: 2;
+
+}
+
+.signup-header h1 {
+        font-size: 2.5rem;
+        color: rgb(12, 13, 19);
+        text-align: center;
+}
+
+/* .signup-header p {
+        font-size: 0.8rem;
+        color:rgb(78, 77, 77);
+        text-align: center;
+} */
+.signup-body {
+        margin: 20px 0px;
+}
+
+.signup-body p {
+        margin: 10px 0;
+}
+
+.signup-body p label {
+        display: block;
+}
+
+.signup-body p input {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid rgb(126, 216, 255);
+        border-radius: 4px;
+        font-size: 1rem;
+        margin-top: 4px;
+}
+
+.signup-body p input:hover {
+        background-color: rgb(233, 233, 233);
+}
+
+.signup-body p input[type="submit"] {
+        background-color: rgb(185, 87, 251);
+        border: none;
+        color: white;
+        cursor: pointer;
+}
+
+.signup-body p input[type="submit"]:hover {
+        background-color: rgb(133, 59, 182);
+}
+
+.signup-footer {
+        color: rgb(78, 77, 77);
+        text-align: center;
+}
+
+.signup-footer p a {
+        color: purple;
+
+}
+
+.circle {
+        width: 400px;
+        height: 400px;
+        border-radius: 200px;
+
+        position: absolute;
+}
+
+.c1 {
+        top: -100px;
+        right: -450px;
+        z-index: 1;
+        background: linear-gradient(to top left, rgb(255, 69, 215), rgb(114, 28, 251));
+}
+
+.c2 {
+        bottom: -30px;
+        left: -450px;
+        background: linear-gradient(to top left, rgb(101, 6, 255), rgb(255, 69, 215));
+}
